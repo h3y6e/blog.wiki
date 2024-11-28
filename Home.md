@@ -9,6 +9,7 @@
 * [[webpack,-typescript,-three.jsでGLSLを外部モジュールとしてimportする]]
 * [[論文読み:-How-Do-Humans-Sketch-Objects?]]
 * [[論文読み:-Shape-from-Shading-through-Shape-Evolution]]
+* [[セキュリティ・キャンプ2019起床記]]
 * [[pyenvでPython-3.4.3がインストールできない-(Ubuntu-18.04)]]
 * [[Ubuntuで解像度の異なる複数のディスプレイを同時にいい感じに使いたい]]
 * [[論文読み:-Neural-Inverse-Rendering-of-an-Indoor-Scene-From-a-Single-Image]]
