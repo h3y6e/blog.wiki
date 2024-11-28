@@ -2,6 +2,7 @@
 
 
 ## 2019
+* [[Netlify----GitHub-ActionsでHugo製ブログの予約投稿]]
 * [[Eigenvectors-from-EigenvaluesをJuliaで検証する]]
 * [[webpack,-typescript,-three.jsでGLSLを外部モジュールとしてimportする]]
 * [[論文読み:-How-Do-Humans-Sketch-Objects?]]
