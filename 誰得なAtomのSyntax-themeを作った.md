@@ -25,7 +25,7 @@ Atomは好きですか？ライトテーマは好きですか？Juliaは好き�
 
 https://twitter.com/h3y6e/status/1065872335108956161
 
-(ちなみにこのSyntax themeは[Flatwhite](https://atom.io/themes/flatwhite-syntax)というもので、foreground colorを変えるのではなくbackground colorを変えるので文書作成に最適です👍)
+(ちなみにこのSyntax themeは[Flatwhite](https://atom.io/themes/flatwhite-syntax)というもので、foreground colorを変えるのではなくbackground colorを変えるので文書作成に最適です)
 
 **テキストエディタとしては絶望的に遅い**と言われているAtomですが、不必要なコアパッケージをVisableする等の工夫をすれば速度面でも問題はない…と思っていた時期も僕にはありました。**VSCodeを使い始めるまでは。**
 
@@ -34,7 +34,7 @@ https://twitter.com/h3y6e/status/1065872335108956161
 
 VSCodeで一目惚れしてからずっと使っているテーマに[Light Owl](https://github.com/sdras/night-owl-vscode-theme/#light-owl)があります。名前の通り、ダークテーマである[Night Owl](https://github.com/sdras/night-owl-vscode-theme)のライトテーマ版なのですが、これは沢山の[他の環境](https://github.com/sdras/night-owl-vscode-theme#other-versions)（テキストエディタだけでなく、端末エミュレータやAlfred, Slack等にも）に移植されるほど人気のあるテーマです。
 
-この記事も勿論VSCode + Light Owlで書いています😉
+この記事も勿論VSCode + Light Owlで書いています
 
 ![vscode-light-owl](https://github.com/user-attachments/assets/f03f7164-8f64-4edd-a985-bda520c51e12)
 
@@ -58,9 +58,9 @@ Julia自体は以前から使っておりJunoの存在も認知していたの�
 
 #### 作成開始時
 `Cmd+Shift+P` でコマンドパレットを表示し "Package Generator: Generate Syntax Theme" を選択すれば、`~/.atom/packages/` にシンボリックリンクの貼られたフォルダが作成されSyntax themeの作成を開始することが出来ます  
-しかし必要最低限の構成しか記述されていないので、この方法で真面目に作ろうとすると大変だと思います
+しかし必要最低限の構成しか記述されていないので、この方法で真面目に作ろうとすると大変だと思います  
 
-1からSyntax themeを作成する場合でも、信頼出来る既存テーマをベースにして作成するほうが楽に感じました。僕はAtomのコアテーマである[One Light](https://github.com/atom/atom/tree/master/packages/one-light-syntax)を参考にして作成しています
+1からSyntax themeを作成する場合でも、信頼出来る既存テーマをベースにして作成するほうが楽に感じました。僕はAtomのコアテーマである[One Light](https://github.com/atom/atom/tree/master/packages/one-light-syntax)を参考にして作成しています  
 
 `~/.atom/packages/` にシンボリックリンクを貼るにはリポジトリ直下で以下を実行します
 ```shell
@@ -120,7 +120,7 @@ AtomとVSCodeではシンタックスハイライトの規則が異なる為、�
 
 ## まとめ
 自分が利用している道具が自分の手によって改善されるという体験は気持ちがいいですね  
-まだ移植作業は終了していませんが、Atomを使っていて且つライトテーマが好きだという人は是非使ってみて下さい😊
+まだ移植作業は終了していませんが、Atomを使っていて且つライトテーマが好きだという人は是非使ってみて下さい
 
 https://atom.io/themes/light-owl-syntax
 
