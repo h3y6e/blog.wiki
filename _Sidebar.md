@@ -2,6 +2,7 @@
 
 
 ## 2019
+* [[Eigenvectors-from-EigenvaluesをJuliaで検証する]]
 * [[webpack,-typescript,-three.jsでGLSLを外部モジュールとしてimportする]]
 * [[論文読み:-How-Do-Humans-Sketch-Objects?]]
 * [[論文読み:-Shape-from-Shading-through-Shape-Evolution]]
