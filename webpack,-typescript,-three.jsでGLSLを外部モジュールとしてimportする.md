@@ -1,8 +1,13 @@
+date: 2019-11-14
+
+typescript + three.jsでGLSLをいい感じに編集したい
+
+---
+
 ## まとめ
 
  - 型定義ファイルを用意
  - `raw-loader` を使用
-
 
 ## はじめに
 three.jsで [ShaderMaterial](https://threejs.org/docs/#api/en/materials/ShaderMaterial) や [RawShaderMaterial](https://threejs.org/docs/#api/en/materials/RawShaderMaterial) を使うと、自作したGLSLを利用することが出来る。  
