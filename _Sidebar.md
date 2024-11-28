@@ -2,6 +2,7 @@
 
 
 ## 2019
+* [[Twitterメインアカウントにbot機能を搭載して運用してるけど意外と上手くやってる]]
 * [[NetlifyとGitHub-ActionsでHugo製ブログの予約投稿]]
 * [[Eigenvectors-from-EigenvaluesをJuliaで検証する]]
 * [[webpack,-typescript,-three.jsでGLSLを外部モジュールとしてimportする]]
