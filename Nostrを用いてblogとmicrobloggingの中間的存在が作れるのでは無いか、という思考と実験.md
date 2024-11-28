@@ -83,7 +83,7 @@ Nostrクライアント上では、[このコメント](https://snort.social/e/n
 一応、本ブログはIndieWebの[Webmention](https://indieweb.org/Webmention)と[pingback](https://indieweb.org/pingback)に対応しており、[Bridgy](https://brid.gy/)を用いることでTwitterやMastodonの投稿は拾えるようにはなっている（埋め込み等はまだしていないがRSSで購読している）。
 しかし、ご存知のようにTwitterのStandard Search APIは取得漏れが多いし、Mastodonはglobal searchを提供していないため、完全ではない。
 
-となると、現状はその場で生成されたアカウント（$\approx$捨て垢）によるコメントを許可する必要があるが、スパムが横行したり治安が大きく悪化したりすることは避けられない。
+となると、現状はその場で生成されたアカウント（≒捨て垢）によるコメントを許可する必要があるが、スパムが横行したり治安が大きく悪化したりすることは避けられない。
 ただ、これはリレーサーバを適切に選ぶことで解決する課題かもしれないし、専用の有償リレーサーバを用意しても面白いかもしれない。
 
 言語化出来ていない・仕様が固まっていない部分が多いが、理想としては[blogとmicrobloggingの中間?](#blogとmicrobloggingの中間)で述べた通り。
