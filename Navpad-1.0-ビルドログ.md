@@ -180,15 +180,16 @@ Gateron Ink Blueを取り付けます。
 
 https://github.com/yushakobo/build-documents/blob/master/Navpad_10/formore/aluminum_feet.md
 
+![bottom_plate](https://github.com/user-attachments/assets/a3f698f2-0d0e-4ab9-a2cd-8f862aabdd36)
 
-![ボトムプレート](/img/2022-03-15/bottom_plate.jpg)
+![aluminum_feet](https://github.com/user-attachments/assets/867b1e41-903e-4277-bd5c-19bd62e3f057)
 
-![aluminum feet](/img/2022-03-15/aluminum_feet.jpg)
 
 ## 完成
-![完成](/img/2022-03-15/kansei.jpg)
 
-![完成2](/img/2022-03-15/navpad_10_rev1_red.jpg)
+![kansei](https://github.com/user-attachments/assets/4aa3859d-57ae-4e41-a727-d1163f9fdb00)
+
+![navpad_10_rev1_red](https://github.com/user-attachments/assets/cee071cb-d275-4384-92ad-458481aa8844)
 
 キーキャップ、キースイッチが青系なのでいい感じに収まったのではないかと思います。
 
