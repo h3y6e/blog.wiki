@@ -15,6 +15,7 @@
 ## 2020
 * [[A2ネットを改善しよう]]
 * [[GitLabのアップデート-&-Zero-downtime-updates-&-Slack通知]]
+* [[nvtopを非rootでインストール]]
 
 ## 2019
 * [[誰得なAtomのSyntax-themeを作った]]
