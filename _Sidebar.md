@@ -12,6 +12,7 @@
 
 ## 2020
 * [[A2ネットを改善しよう]]
+* [[GitLabのアップデート-&-Zero-downtime-updates-&-Slack通知]]
 
 ## 2019
 * [[誰得なAtomのSyntax-themeを作った]]
