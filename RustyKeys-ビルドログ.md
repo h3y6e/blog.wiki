@@ -99,7 +99,7 @@ RustyKeys本体の組み立てを行います。
 ダイオードのリード線を曲げます。
 今回は6個なので1つずつ曲げてもそれほど時間はかかりません。
 
-大量のダイオードを曲げることがあるなら、Thingiverse等で[Diode bender](https://www.thingiverse.com/search?q=Diode+bender)と検索してダイオードをいい感じに曲げてくれる君の3Dモデルを手に入れ、3Dプリンタ[^make] で印刷すると良いでしょう。
+大量のダイオードを曲げることがあるなら、Thingiverse等で[Diode bender](https://www.thingiverse.com/search?q=Diode+bender)と検索してダイオードをいい感じに曲げてくれる君の3Dモデルを手に入れ、3Dプリンタで印刷すると良いでしょう。
 
 ![bended_diode](https://github.com/user-attachments/assets/ad5ef48b-6f72-4ede-a9f0-2f9769e1cf65)
 
@@ -118,10 +118,6 @@ RustyKeys本体の組み立てを行います。
 リード線の余った部分をペンチで切り落とします。切った際にどこかに飛んでいかないように、テープで繋げておくと良いです。
 
 ![remove_lead_wires](https://github.com/user-attachments/assets/72ae9026-d824-4518-9dd5-39e2a21ad87a)
-
-~~~
-[^make]: 先程紹介した[CAMPHOR- Make](https://blog.camph.net/news/open-camphor-make/)には積層方式と光造形方式の3Dプリンタがあるので、是非ここで印刷してみては如何でしょうか。
-~~~
 
 ### キースイッチのルブ
 
@@ -247,10 +243,10 @@ Darwin mbp2019.local 21.4.0 Darwin Kernel Version 21.4.0: Fri Mar 18 00:45:05 PD
 ジャンパ線で本体とデバッグアダプタを接続します。対応は以下です。
 
 | 本体側ピン | デバッグアダプタ側ピン |
-| :-- | :-- |
-| SWDIO | GP4（GPIO4） |
-| GND | GND |
-| SWCLK | GP2（GPIO2） |
+| :--------- | :--------------------- |
+| SWDIO      | GP4（GPIO4）           |
+| GND        | GND                    |
+| SWCLK      | GP2（GPIO2）           |
 
 デバッグアダプタ -> 本体の順に、2本のUSBケーブルで開発用PCに接続します。
 

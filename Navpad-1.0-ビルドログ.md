@@ -82,7 +82,7 @@ Aluminum feetセットを使う場合、M2 7mmスペーサーは使用しませ�
 ### オプション
 
 - コンスルー: 2本
-ProMicroの取り付けに用います。もげ対策済みProMicro[^もげMicro] とコンスルーが余っていたので今回はそれを用いました。
+ProMicroの取り付けに用います。もげ対策済みProMicro (もげ予防 - Self-Made Keyboards in Japan](https://scrapbox.io/self-made-kbds-ja/%E3%82%82%E3%81%92%E4%BA%88%E9%98%B2) を参照) とコンスルーが余っていたので今回はそれを用いました。
 
 - スタビライザー 2Uサイズ: 3個
 `0` キー、`+` キー、`Enter` キーを2Uで使うために必要です。
@@ -100,10 +100,6 @@ ProMicroの取り付けに用います。もげ対策済みProMicro[^もげMicro
 - ロータリーエンコーダ用ノブ: 1個
 
 Amazonで適当に買ったやつを使いました。
-
-~~~
-[^もげMicro]: [もげ予防 - Self-Made Keyboards in Japan](https://scrapbox.io/self-made-kbds-ja/%E3%82%82%E3%81%92%E4%BA%88%E9%98%B2) を参照。
-~~~
 
 ## 組み立て
 ### ダイオードのはんだ付け
