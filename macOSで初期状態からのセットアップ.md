@@ -4,8 +4,6 @@ date: 2022-12-05
 
 2024年追記: 現在は https://github.com/h3y6e/dotfiles のコマンド数回で完全に環境を再現できるようにしている
 
----
-
 https://twitter.com/h3y6e/status/1049345182955528197
 
 以前は[mackup](https://github.com/lra/mackup)を使っていたが、ここまで厳密にファイルを同期させたくない事が多かったのと、Intel MacとARM Macを同時に使いたかったので、現在は[chezmoi](https://github.com/twpayne/chezmoi)を使っている。
