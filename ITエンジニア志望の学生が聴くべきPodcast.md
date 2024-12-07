@@ -19,36 +19,26 @@ SCHOOL OF LOCK!、オールナイトニッポン、SUNDAY NIGHT DREAMER、wktk�
 宿題やテスト勉強をやりながらずっと聴いていたのを覚えています。
 高校生になってからは毎週決まった時間にラジオを聴くという行為が難しくなったのもあり、現在に至るまで通学時間や作業中などにPodcastを聴いています。
 
-近年はPodcast配信プラットフォームも充実してきており[^配信プラットフォーム]、また配信用機材も比較的高性能なものが素人でも手の届く価格になってきています。  
+近年はPodcast配信プラットフォームも充実してきており、また配信用機材も比較的高性能なものが素人でも手の届く価格になってきています。  
 2000年代後半に流行ったPodcastが、去年あたりから再び盛り上がりを見せているように感じます。
 
 僕が購読しているPodcastはジャンルが様々ありますが、今回はITエンジニア志望の学生におすすめするという視点で幾つか紹介します。
 
-~~~
-[^配信プラットフォーム]: 例えば[Spotify](https://www.spotify.com/jp/)は録音・編集・配信が出来るPodcastサービスである[Anchor](https://anchor.fm/)を買収したり、[Google Podcasts](https://podcasts.google.com/)にiOSアプリが登場したり、[Amazon MusicでPodcast](https://www.amazon.co.jp/music/lp/podcasts)が利用可能になったりしています。
-~~~
-
 ## Podcastで技術を知る
-IT/Tech系では英語圏のものだと沢山良いPodcastがあります[^英語圏の技術系podcasts] が、ここでは日本語のものをピックアップしています。
-
-~~~
-[^英語圏の技術系podcasts]: "[best tech podcasts](https://www.google.com/search?q=best+tech+podcasts)"等でググると大量に出てきます。 僕は[Software Engineering Daily](https://softwareengineeringdaily.com/)や[Waveform: The MKBHD Podcast](https://bit.ly/WaveformMKBHD)を最近聴いています。
-~~~
+IT/Tech系では英語圏のものだと沢山良いPodcastがありますが、ここでは日本語のものをピックアップしています。
 
 ### Rebuild
 技術系の話題について幅広く取り上げているPodcastです。
 1エピソード2時間以上の雑談ベースのPodcastであるため、作業をしながら聴いたり通学時間で聴いたりするのが良いです。
 
 日本のエンジニア界隈でPodcastが流行るきっかけとなったPodcast番組でもあります。
-技術系Podcastではfmドメイン[^fmドメイン] を取る傾向にありますが、RebuildのWebサイトである[rebuild.fm](https://rebuild.fm/)に触発されているものも多いと考えられます。
+技術系Podcastではfmドメインを取る傾向にありますが、RebuildのWebサイトである[rebuild.fm](https://rebuild.fm/)に触発されているものも多いと考えられます。
+因みに、fmドメインは年1万円程するので、Podcastを継続して配信するハードルが高くなっている要因の1つになっています。
+別にfmドメインを取る必要は全く無く、良いマイクを買ったほうが良いとmiyagawaさんは言っています（[#80](https://rebuild.fm/80/#t=00:39:17), [#264](https://rebuild.fm/264/#t=00:30:22)など）。
 
 僕はhakさん回が好きです。
 
 https://rebuild.fm/ 
-
-~~~
-[^fmドメイン]: 因みに、fmドメインは年1万円程するので、Podcastを継続して配信するハードルが高くなっている要因の1つになっています。別にfmドメインを取る必要は全く無く、良いマイクを買ったほうが良いと宮川さんは言っています（[#80](https://rebuild.fm/80/#t=00:39:17), [#264](https://rebuild.fm/264/#t=00:30:22)など）。
-~~~
 
 ### mozaic.fm
 
@@ -156,12 +146,8 @@ https://www.ted.com/about/programs-initiatives/ted-talks/ted-talks-daily
 気になるPodcast番組はありましたか？
 興味は持ったけど何から聞いたらいいのか分からないという方や、もっと聴くべき番組があるぞと言いたい方もいると思います。
 
-そんなあなたに、[CAMPHOR-](https://camph.net/)のSlack[^slack] には **#podcast** というチャンネルがあります！
-現在このチャンネルには10人しか入ってないので、普段からPodcast聞いてるよって人は勿論、聞いてなかったけど興味を持ったって人はぜひ入りましょう。\strike{僕が感想をコメントしていないのも原因の1つですが、}RSS Readerと化しているので寂しいです。
+そんなあなたに、[CAMPHOR-](https://camph.net/)のSlackには **#podcast** というチャンネルがあります！
+現在このチャンネルには10人しか入ってないので、普段からPodcast聞いてるよって人は勿論、聞いてなかったけど興味を持ったって人はぜひ入りましょう。~~僕が感想をコメントしていないのも原因の1つですが、~~RSS Readerと化しているので寂しいです。
 
 Podcastトーク、一緒にしませんか？
 ![camphor-slack_podcast](https://github.com/user-attachments/assets/15573b16-2d52-4718-9a98-589f419f36f1)
-
-~~~
-[^slack]: CAMPHOR-のSlackには[CAMPHOR- HOUSE](https://camph.net/#house)へ2回以上来ていただけると参加することが出来ます。学生の方は是非[普段の開館日](https://camph.net/schedule/)に作業や雑談などをしに来てください！
-~~~
