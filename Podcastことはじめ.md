@@ -2,8 +2,6 @@ date: 2022-12-09
 
 CAMPHOR-でPodcastを始めたので収録から配信までの知見を書く。
 
----
-
 この記事は[CAMPHOR- Advent Calendar 2022](https://advent.camph.net)の9日目の記事です。
 
 ## はじめに
