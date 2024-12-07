@@ -2,8 +2,6 @@ date: 2019-12-23
 
 Atomは好きですか？ライトテーマは好きですか？Juliaは好きですか？
 
----
-
 この記事は [CAMPHOR- Advent Calendar](https://advent.camph.net/) 2019の23日目の記事です
 
 22日目の記事は[kazbno](https://twitter.com/kazbno)氏による[Verilogでミニプロセッサを実装してみた](http://kaz7890.hatenablog.com/entry/simple-riscv)でした
