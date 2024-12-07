@@ -2,8 +2,6 @@ date: 2022-05-02
 
 RustyKeysのビルドログです。
 
----
-
 ## はじめに
 
 本稿は[KOBA789](https://twitter.com/KOBA789)さんが設計された[RustyKeys](https://koba789.booth.pm/items/3787019)のビルドログです。参考までに活用していただければ幸いです。
