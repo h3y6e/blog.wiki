@@ -2,8 +2,6 @@ date: 2019-12-08
 
 自分のTwitterアカウントに付属している単位取得率botと降水量を教えてくれるbotについて
 
----
-
 この記事は [Kyoto University Advent Calendar 2019](https://adventar.org/calendars/4251) の8日目の記事です
 
 7日目は [くに\(❛ω❛. _) )_みち](https://twitter.com/ku2m1)氏による [『7月から記録している「幸福度」とそのグラフについて』](https://note.com/hina0303_/n/n063d41022c90) でした。飲酒時は幸福度が比較的高いという結果が面白いなと思いました。それぞれ一人で飲んでいたのか人と会って飲んでいたのかが気になりますね
