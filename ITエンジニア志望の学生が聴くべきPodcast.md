@@ -2,8 +2,6 @@ date: 2020-12-20
 
 おすすめのPodcast番組を紹介して皆んなとPodcastトークがしたい
 
----
-
 この記事は、[CAMPHOR- Advent Calendar 2020](https://advent.camph.net/)の20日目の記事です。
 
 こんにちは、[へいほぅ](https://twitter.com/h3y6e)です。修士1回生で、[CAMPHOR-](https://camph.net/)の運営メンバーです。  
