@@ -1,1 +1,1 @@
-[Top](#) | [[Home]] | [About](https://h3y6e.com)
+[Top](#) | [[Home]]
