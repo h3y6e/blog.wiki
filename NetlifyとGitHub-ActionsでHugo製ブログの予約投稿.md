@@ -1,4 +1,7 @@
+---
+title: NetlifyとGitHub ActionsでHugo製ブログの予約投稿
 date: 2019-12-07
+---
 
 ## モチベーション
 
