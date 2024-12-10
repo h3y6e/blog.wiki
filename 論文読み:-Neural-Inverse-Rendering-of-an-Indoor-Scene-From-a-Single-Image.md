@@ -1,4 +1,7 @@
+---
+title: "論文読み: Neural Inverse Rendering of an Indoor Scene From a Single Image"
 date: 2019-05-17
+---
 
  - Neural Inverse Rendering of an Indoor Scene from a Single Image
  - Soumyadip Sengupta, Jinwei Gu, Kihwan Kim, Guilin Liu, David W. Jacobs, Jan Kautz
