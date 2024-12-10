@@ -2,9 +2,6 @@
 
 
 ## 2019
-* [[webpack,-typescript,-three.jsでGLSLを外部モジュールとしてimportする]]
-* [[論文読み:-How-Do-Humans-Sketch-Objects]]
-* [[論文読み:-Shape-from-Shading-through-Shape-Evolution]]
 * [[セキュリティ・キャンプ2019参加記]]
 * [[セキュリティ・キャンプ2019起床記]]
 * [[pyenvでPython-3.4.3がインストールできない-(Ubuntu-18.04)]]
