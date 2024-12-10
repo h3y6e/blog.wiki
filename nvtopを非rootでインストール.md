@@ -1,4 +1,7 @@
+---
+title: nvtopを非rootでインストール
 date: 2020-01-28
+---
 
 htopのnvidia-smi版的なやつ： [nvtop](https://github.com/Syllo/nvtop)  
 いい感じになるのでオススメ。
