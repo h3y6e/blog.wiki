@@ -1,4 +1,7 @@
+---
+title: Podcastことはじめ
 date: 2022-12-09
+---
 
 CAMPHOR-でPodcastを始めたので収録から配信までの知見を書く。
 
