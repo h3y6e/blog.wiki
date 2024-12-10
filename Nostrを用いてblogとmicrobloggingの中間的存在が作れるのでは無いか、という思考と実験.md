@@ -1,4 +1,7 @@
+---
+title: Nostrを用いてblogとmicrobloggingの中間的存在が作れるのでは無いか、という思考と実験
 date: 2023-02-08
+---
 
 経緯: [note1mujewncmefzs0xgz7u8mmcz36a85du63hc2lulgj690xdtyn8z5s9vgt5e](https://snort.social/e/note1mujewncmefzs0xgz7u8mmcz36a85du63hc2lulgj690xdtyn8z5s9vgt5e)
 
