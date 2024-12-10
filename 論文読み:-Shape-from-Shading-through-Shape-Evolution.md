@@ -1,4 +1,7 @@
+---
+title: "論文読み: Shape from Shading through Shape Evolution"
 date: 2019-08-29
+---
 
 * Shape from Shading through Shape Evolution
 * Dawei Yang, Jia Deng
