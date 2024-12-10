@@ -1,4 +1,7 @@
+---
+title: GitLabのアップデート & Zero downtime updates & Slack通知
 date: 2020-05-08
+---
 
 バイト先でGitLabをGCP上にホスティングしているのだが、GitLabのアップデートが暫くされていなかったので、やった。
 
