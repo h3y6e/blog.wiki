@@ -1,4 +1,7 @@
+---
+title: RustyKeys ビルドログ
 date: 2022-05-02
+---
 
 RustyKeysのビルドログです。
 
