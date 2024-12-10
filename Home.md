@@ -2,8 +2,6 @@
 
 
 ## 2020
-* [[買って良or悪かったもの2020]]
-* [[ITエンジニア志望の学生が聴くべきPodcast]]
 * [[A2ネットを改善しよう]]
 * [[GitLabのアップデート-&-Zero-downtime-updates-&-Slack通知]]
 * [[nvtopを非rootでインストール]]
