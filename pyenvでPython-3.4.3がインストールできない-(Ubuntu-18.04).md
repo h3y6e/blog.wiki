@@ -1,4 +1,7 @@
+---
+title: pyenvでPython 3.4.3がインストールできない (Ubuntu 18.04)
 date: 2019-06-28
+---
 
 Ubuntu18.04のpyenvでPython 3.4.3がインストールできなかったのでその解決法
 
