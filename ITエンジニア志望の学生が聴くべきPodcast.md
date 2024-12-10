@@ -1,4 +1,7 @@
+---
+title: ITエンジニア志望の学生が聴くべきPodcast
 date: 2020-12-20
+---
 
 おすすめのPodcast番組を紹介して皆んなとPodcastトークがしたい
 
