@@ -2,7 +2,6 @@
 
 
 ## 2020
-* [[A2ネットを改善しよう]]
 * [[GitLabのアップデート-&-Zero-downtime-updates-&-Slack通知]]
 * [[nvtopを非rootでインストール]]
 
