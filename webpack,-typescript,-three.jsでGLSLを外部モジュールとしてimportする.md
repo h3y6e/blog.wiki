@@ -1,4 +1,7 @@
+---
+title: webpack, typescript, three.jsでGLSLを外部モジュールとしてimportする
 date: 2019-11-14
+---
 
 ## まとめ
 
