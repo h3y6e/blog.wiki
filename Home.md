@@ -1,11 +1,7 @@
 <!-- backlink:start -->
 
 
-## 2023
-* [[Nostrを用いてblogとmicrobloggingの中間的存在が作れるのでは無いか、という思考と実験]]
-
 ## 2022
-* [[2022年に聴いていたPodcast]]
 * [[Podcastことはじめ]]
 * [[macOSで初期状態からのセットアップ]]
 * [[RustyKeys-ビルドログ]]
