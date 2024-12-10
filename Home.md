@@ -1,12 +1,7 @@
 <!-- backlink:start -->
 
 
-## 2020
-* [[GitLabのアップデート-&-Zero-downtime-updates-&-Slack通知]]
-* [[nvtopを非rootでインストール]]
-
 ## 2019
-* [[誰得なAtomのSyntax-themeを作った]]
 * [[Twitterメインアカウントにbot機能を搭載して運用してるけど意外と上手くやってる]]
 * [[NetlifyとGitHub-ActionsでHugo製ブログの予約投稿]]
 * [[Eigenvectors-from-EigenvaluesをJuliaで検証する]]
