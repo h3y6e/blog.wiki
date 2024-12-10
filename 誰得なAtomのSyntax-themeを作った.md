@@ -1,4 +1,7 @@
+---
+title: 誰得なAtomのSyntax themeを作った
 date: 2019-12-23
+---
 
 Atomは好きですか？ライトテーマは好きですか？Juliaは好きですか？
 
