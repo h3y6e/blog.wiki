@@ -1,4 +1,7 @@
+---
+title: "論文読み: How Do Humans Sketch Objects?"
 date: 2019-10-24
+---
 
 * How Do Humans Sketch Objects? 
 * Mathias Eitz, James Hays, Marc Alexa
